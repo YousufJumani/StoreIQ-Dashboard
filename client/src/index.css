@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gray-950 text-gray-100 font-sans antialiased;
+  }
+  ::-webkit-scrollbar {
+    @apply w-1.5 h-1.5;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-gray-900;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-gray-700 rounded-full;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-gray-900 border border-gray-800 rounded-2xl p-5;
+  }
+  .card-title {
+    @apply text-xs font-semibold uppercase tracking-widest text-gray-500 mb-1;
+  }
+  .badge {
+    @apply inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-xs font-medium;
+  }
+  .badge-green {
+    @apply badge bg-emerald-500/10 text-emerald-400;
+  }
+  .badge-red {
+    @apply badge bg-red-500/10 text-red-400;
+  }
+  .badge-yellow {
+    @apply badge bg-yellow-500/10 text-yellow-400;
+  }
+  .badge-blue {
+    @apply badge bg-blue-500/10 text-blue-400;
+  }
+  .btn {
+    @apply px-4 py-2 rounded-lg text-sm font-medium transition-colors cursor-pointer;
+  }
+  .btn-primary {
+    @apply btn bg-brand-600 hover:bg-brand-500 text-white;
+  }
+  .btn-ghost {
+    @apply btn bg-transparent hover:bg-gray-800 text-gray-400 hover:text-gray-100;
+  }
+  .tab-active {
+    @apply bg-brand-600 text-white;
+  }
+  .tab-inactive {
+    @apply text-gray-400 hover:text-gray-100 hover:bg-gray-800;
+  }
+}
